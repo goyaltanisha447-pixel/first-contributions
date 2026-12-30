@@ -318,6 +318,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Harsh Sharma](https://github.com/Harshagnih0tri)
 - [Jonathan Quinteros](https://github.com)
 - [Farhan Ali Arshad](https://github.com/farhanaliarshad1)Hey, I'm Farhan. This is my first contribution to open source!
+[tanisha] hey , 
 - [AyuGH3](https://github.com/AyuGH3)
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
 - [KevinChen225](https://github.com/KevinChen225) - Hello,this is my first PR.
